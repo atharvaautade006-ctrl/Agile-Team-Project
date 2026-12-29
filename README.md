@@ -25,3 +25,9 @@ Web Application
 ## Features
 -User Login
 -Dashboard
+-Data Management
+
+##Branching Strategy
+-main:Contains stable project code.
+-feature-login:Usesd for login feature development.
+-feature-dashboard:Used for dashboard
